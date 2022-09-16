@@ -1,5 +1,8 @@
 # Technologieentscheidungen
 
+## Werte 
+Werte die uns wichtig sind und uns lenken
+
 ## Frontend
 - Wyndows Feyrich, Projektleiter des VT Dashboards
 ### Technologien
