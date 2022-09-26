@@ -29,3 +29,5 @@ hosted MongoDB bei Atlas
 ### Rechtfertigung
 
 ## Architektur
+
+![Prozesse in der Software](https://user-images.githubusercontent.com/33841685/192251958-25485afa-d2c7-4f7e-b104-99b8615d1f57.jpg)
