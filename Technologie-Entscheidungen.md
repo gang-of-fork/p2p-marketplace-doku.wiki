@@ -27,3 +27,5 @@ Deno mit Opine und odatafy-mongodb
 hosted MongoDB bei Atlas
 
 ### Rechtfertigung
+
+## Architektur
