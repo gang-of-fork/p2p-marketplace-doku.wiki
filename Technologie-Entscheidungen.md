@@ -17,10 +17,11 @@ Svelte mit SvelteMaterialUI
 - Robin Reyer
 - Fynn Weyrich
 
-### Technologien
-Deno mit Opine und odatafy-mongodb
+### Technologieentscheidungen
+- Opine auf Deno: Empfohlene Technologie in der Vorlesung, mit der wir schon gute Erfahrungen gesammelt haben
+- MongoDB als Datenbank: Bietet als objektrelationale Datenbank hohe Flexibilität in der Anwendung und bietet trotzdem sehr gute Unterstützung für Referenz zwischen Collections
+- MetaMask Single-Sign-On: Durch Verwendung des Metamask Single-Sign-Ons werden die Ziele Anonymität und Sicherheit erreicht. Eine öffentliche Walletadresse ist einer der anonymsten Identifier, die uns zur Verfügung stehen. Außerdem bietet ein Ethereum Wallet bereits ein generiertes Schlüsselpaar, mit dem ein simpler RSA-Zero Knowledge Proof als Single-Sign-On Konzept implementiert werden kann. So müssen zu keinem Punkt des Authentifizierungsvorgangs persönliche Daten (z.B. Email Adressen) oder geheime Daten (z.B. Passwörter) übertragen werden.
 
-### Rechtfertigung
 
 ## Datenbank
 ### Technologien
