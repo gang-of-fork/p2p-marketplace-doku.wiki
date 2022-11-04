@@ -10,8 +10,9 @@ Werte die uns wichtig sind und uns lenken:
 - Steffen Huels
 - Maik Kebernik
 
-### Technologien
-Svelte mit SvelteMaterialUI
+### Technologieentscheidungen
+- Svelte: Empfohlene Technologie in der Vorlesung, mit der wir schon gute Erfahrungen gesammelt haben
+- SMUI: Wiederverwendung von Softwarekomponenten um Entwicklungszeit zu minimieren
 
 ## Backend
 - Robin Reyer
