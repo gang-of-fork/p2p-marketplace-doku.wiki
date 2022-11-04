@@ -4,7 +4,7 @@
 # Personas und User-Stories
 Als **Sebastian Seller** möchte ich meine Kryptowährungen gegen Bargeld tauschen können, um keine digitalen Transaktionsspuren zu hinterlassen. 
 
-Als **Bernd Buyer** will ich mehr in Kryptowährungen investieren, um so unabhängiger von dem staatlich kontrollierenden Währungen zu sein und da ich keine Transaktionsdaten an die EZB weitergeben möchte. 
+Als **Bernd Buyer** will ich mehr in Kryptowährungen investieren, um so unabhängiger von dem staatlich kontrollierten Währungen zu sein und da ich keine Transaktionsdaten an die EZB weitergeben möchte. 
 
 Als **Dieter Dezentral** ist es mir wichtig, dass der Tausch anonymisiert und dezentral geschehen kann, damit keine staatliche Organisation Einfluss auf mein Geld haben kann.
 
